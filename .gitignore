@@ -1,6 +1,8 @@
 # Datasets
 data/
 *.csv
+!/splits/golub_split.csv
+!/splits/shipp_split.csv
 *.rda
 *.tar.gz
 
@@ -19,3 +21,23 @@ venv/
 Thumbs.db
 
 articles/
+
+# Local notes, assistant settings and scratch work
+/AGENTS.md
+/SESSION_LOG.md
+/NOTLAR.md
+/code/deneme.ipynb
+/.vscode/
+/.idea/
+
+# Video and report exports
+/*.mp4
+/report.pdf
+/reportLatex/*.aux
+/reportLatex/*.log
+/reportLatex/*.out
+/reportLatex/*.bbl
+/reportLatex/*.blg
+/reportLatex/*.synctex.gz
+/reportLatex/*.fls
+/reportLatex/*.fdb_latexmk
