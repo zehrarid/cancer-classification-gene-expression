@@ -20,24 +20,7 @@ venv/
 .DS_Store
 Thumbs.db
 
-articles/
-
-# Local notes, assistant settings and scratch work
-/AGENTS.md
-/SESSION_LOG.md
-/NOTLAR.md
+# Scratch work and editor settings
 /code/deneme.ipynb
 /.vscode/
 /.idea/
-
-# Video and report exports
-/*.mp4
-/report.pdf
-/reportLatex/*.aux
-/reportLatex/*.log
-/reportLatex/*.out
-/reportLatex/*.bbl
-/reportLatex/*.blg
-/reportLatex/*.synctex.gz
-/reportLatex/*.fls
-/reportLatex/*.fdb_latexmk
