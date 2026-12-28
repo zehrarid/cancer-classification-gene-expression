@@ -1,0 +1,4 @@
+dataset,repeat,outer_fold,outer_seed,inner_seed,selector,log2,classifier,candidate_id,parameters,ba_1,ba_2,ba_3,mean_ba,se_ba
+golub,2,3,43,4303,baseline,False,Decision Tree,46,"{""classifier__class_weight"": ""balanced"", ""classifier__criterion"": ""entropy"", ""classifier__max_depth"": 1, ""classifier__min_samples_leaf"": 1}",0.9230769230769231,1.0,1.0,0.9743589743589745,0.025641025641025626
+golub,2,3,43,4303,baseline,False,Linear SVM,1,"{""classifier__C"": 0.01, ""classifier__class_weight"": null}",0.9285714285714286,0.8397435897435898,0.9285714285714286,0.898962148962149,0.02960927960927962
+golub,2,3,43,4303,baseline,False,XGBoost,1,"{""classifier__balance"": true, ""classifier__model__learning_rate"": 0.1, ""classifier__model__max_depth"": 2, ""classifier__model__min_child_weight"": 3, ""classifier__model__n_estimators"": 100, ""classifier__model__reg_lambda"": 10}",0.9285714285714286,0.7564102564102564,1.0,0.894993894993895,0.07229471826348971

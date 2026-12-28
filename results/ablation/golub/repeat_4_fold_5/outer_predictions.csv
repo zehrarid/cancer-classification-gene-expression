@@ -1,0 +1,43 @@
+dataset,repeat,outer_fold,outer_seed,inner_seed,selector,log2,classifier,patient_id,y_true,y_pred,y_score
+golub,4,5,45,4505,baseline,False,Decision Tree,1,1,1,0.9743589743589743
+golub,4,5,45,4505,baseline,False,Decision Tree,3,1,1,0.9743589743589743
+golub,4,5,45,4505,baseline,False,Decision Tree,15,1,1,0.9743589743589743
+golub,4,5,45,4505,baseline,False,Decision Tree,17,1,1,0.9743589743589743
+golub,4,5,45,4505,baseline,False,Decision Tree,20,1,1,0.9743589743589743
+golub,4,5,45,4505,baseline,False,Decision Tree,21,1,1,0.9743589743589743
+golub,4,5,45,4505,baseline,False,Decision Tree,26,1,1,0.9743589743589743
+golub,4,5,45,4505,baseline,False,Decision Tree,37,0,1,0.9743589743589743
+golub,4,5,45,4505,baseline,False,Decision Tree,38,0,1,0.9743589743589743
+golub,4,5,45,4505,baseline,False,Decision Tree,40,1,0,0.0
+golub,4,5,45,4505,baseline,False,Decision Tree,45,1,1,0.9743589743589743
+golub,4,5,45,4505,baseline,False,Decision Tree,50,0,0,0.0
+golub,4,5,45,4505,baseline,False,Decision Tree,58,0,0,0.0
+golub,4,5,45,4505,baseline,False,Decision Tree,60,0,1,0.9743589743589743
+golub,4,5,45,4505,baseline,False,XGBoost,1,1,1,0.6311563849449158
+golub,4,5,45,4505,baseline,False,XGBoost,3,1,1,0.8344122767448425
+golub,4,5,45,4505,baseline,False,XGBoost,15,1,1,0.8344122767448425
+golub,4,5,45,4505,baseline,False,XGBoost,17,1,1,0.5540350675582886
+golub,4,5,45,4505,baseline,False,XGBoost,20,1,1,0.8344122767448425
+golub,4,5,45,4505,baseline,False,XGBoost,21,1,1,0.8344122767448425
+golub,4,5,45,4505,baseline,False,XGBoost,26,1,1,0.8344122767448425
+golub,4,5,45,4505,baseline,False,XGBoost,37,0,0,0.34428560733795166
+golub,4,5,45,4505,baseline,False,XGBoost,38,0,1,0.5938993096351624
+golub,4,5,45,4505,baseline,False,XGBoost,40,1,1,0.6728125810623169
+golub,4,5,45,4505,baseline,False,XGBoost,45,1,1,0.6311563849449158
+golub,4,5,45,4505,baseline,False,XGBoost,50,0,0,0.1764558106660843
+golub,4,5,45,4505,baseline,False,XGBoost,58,0,0,0.1764558106660843
+golub,4,5,45,4505,baseline,False,XGBoost,60,0,0,0.34428560733795166
+golub,4,5,45,4505,baseline,False,Linear SVM,1,1,1,1.1090531661073693
+golub,4,5,45,4505,baseline,False,Linear SVM,3,1,1,1.082589663540092
+golub,4,5,45,4505,baseline,False,Linear SVM,15,1,1,1.5214572629863288
+golub,4,5,45,4505,baseline,False,Linear SVM,17,1,1,0.09070043088915128
+golub,4,5,45,4505,baseline,False,Linear SVM,20,1,1,2.4258791401306192
+golub,4,5,45,4505,baseline,False,Linear SVM,21,1,1,1.1432333891376885
+golub,4,5,45,4505,baseline,False,Linear SVM,26,1,1,0.8242755308750362
+golub,4,5,45,4505,baseline,False,Linear SVM,37,0,0,-0.7026446747175157
+golub,4,5,45,4505,baseline,False,Linear SVM,38,0,0,-0.43408622884379916
+golub,4,5,45,4505,baseline,False,Linear SVM,40,1,1,0.03714330962467394
+golub,4,5,45,4505,baseline,False,Linear SVM,45,1,1,0.7986800545661121
+golub,4,5,45,4505,baseline,False,Linear SVM,50,0,0,-0.9070284723545976
+golub,4,5,45,4505,baseline,False,Linear SVM,58,0,0,-0.25014860250747545
+golub,4,5,45,4505,baseline,False,Linear SVM,60,0,0,-0.27088526472984226

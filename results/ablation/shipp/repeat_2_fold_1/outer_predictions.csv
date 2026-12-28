@@ -1,0 +1,49 @@
+dataset,repeat,outer_fold,outer_seed,inner_seed,selector,log2,classifier,patient_id,y_true,y_pred,y_score
+shipp,2,1,43,4301,baseline,False,Linear SVM,GSM1685743,1,1,0.8110876231608469
+shipp,2,1,43,4301,baseline,False,Linear SVM,GSM1685745,1,1,1.0015792063552236
+shipp,2,1,43,4301,baseline,False,Linear SVM,GSM1685751,1,1,1.0505411538424978
+shipp,2,1,43,4301,baseline,False,Linear SVM,GSM1685753,1,1,0.8923875158303043
+shipp,2,1,43,4301,baseline,False,Linear SVM,GSM1685756,0,0,-0.5159261279986259
+shipp,2,1,43,4301,baseline,False,Linear SVM,GSM1685759,0,0,-0.48722434701560535
+shipp,2,1,43,4301,baseline,False,Linear SVM,GSM1685760,1,1,1.3682613761711555
+shipp,2,1,43,4301,baseline,False,Linear SVM,GSM1685767,1,1,0.7761855787844126
+shipp,2,1,43,4301,baseline,False,Linear SVM,GSM1685770,1,1,0.5666358863348295
+shipp,2,1,43,4301,baseline,False,Linear SVM,GSM1685779,1,1,0.6961967789830168
+shipp,2,1,43,4301,baseline,False,Linear SVM,GSM1685781,1,1,1.0797918423394146
+shipp,2,1,43,4301,baseline,False,Linear SVM,GSM1685789,1,1,1.4257888860760564
+shipp,2,1,43,4301,baseline,False,Linear SVM,GSM1685796,1,1,1.2934853281403271
+shipp,2,1,43,4301,baseline,False,Linear SVM,GSM1685797,1,1,0.9982903263690704
+shipp,2,1,43,4301,baseline,False,Linear SVM,GSM1685804,0,0,-0.05813387269088466
+shipp,2,1,43,4301,baseline,False,Linear SVM,GSM1685810,0,0,-1.0721358331241522
+shipp,2,1,43,4301,baseline,False,XGBoost,GSM1685743,1,0,0.29041415452957153
+shipp,2,1,43,4301,baseline,False,XGBoost,GSM1685745,1,1,0.5337364673614502
+shipp,2,1,43,4301,baseline,False,XGBoost,GSM1685751,1,1,0.9202723503112793
+shipp,2,1,43,4301,baseline,False,XGBoost,GSM1685753,1,1,0.9120458364486694
+shipp,2,1,43,4301,baseline,False,XGBoost,GSM1685756,0,0,0.10029350966215134
+shipp,2,1,43,4301,baseline,False,XGBoost,GSM1685759,0,0,0.10590798407793045
+shipp,2,1,43,4301,baseline,False,XGBoost,GSM1685760,1,1,0.9202723503112793
+shipp,2,1,43,4301,baseline,False,XGBoost,GSM1685767,1,1,0.8838617205619812
+shipp,2,1,43,4301,baseline,False,XGBoost,GSM1685770,1,1,0.9120458364486694
+shipp,2,1,43,4301,baseline,False,XGBoost,GSM1685779,1,1,0.9013451337814331
+shipp,2,1,43,4301,baseline,False,XGBoost,GSM1685781,1,1,0.9120458364486694
+shipp,2,1,43,4301,baseline,False,XGBoost,GSM1685789,1,1,0.9202723503112793
+shipp,2,1,43,4301,baseline,False,XGBoost,GSM1685796,1,1,0.7790728211402893
+shipp,2,1,43,4301,baseline,False,XGBoost,GSM1685797,1,1,0.9120458364486694
+shipp,2,1,43,4301,baseline,False,XGBoost,GSM1685804,0,1,0.5092880725860596
+shipp,2,1,43,4301,baseline,False,XGBoost,GSM1685810,0,0,0.1276383399963379
+shipp,2,1,43,4301,baseline,False,Decision Tree,GSM1685743,1,0,0.16666666666666666
+shipp,2,1,43,4301,baseline,False,Decision Tree,GSM1685745,1,0,0.16666666666666666
+shipp,2,1,43,4301,baseline,False,Decision Tree,GSM1685751,1,1,1.0
+shipp,2,1,43,4301,baseline,False,Decision Tree,GSM1685753,1,1,1.0
+shipp,2,1,43,4301,baseline,False,Decision Tree,GSM1685756,0,0,0.16666666666666666
+shipp,2,1,43,4301,baseline,False,Decision Tree,GSM1685759,0,0,0.16666666666666666
+shipp,2,1,43,4301,baseline,False,Decision Tree,GSM1685760,1,1,1.0
+shipp,2,1,43,4301,baseline,False,Decision Tree,GSM1685767,1,1,1.0
+shipp,2,1,43,4301,baseline,False,Decision Tree,GSM1685770,1,1,1.0
+shipp,2,1,43,4301,baseline,False,Decision Tree,GSM1685779,1,1,1.0
+shipp,2,1,43,4301,baseline,False,Decision Tree,GSM1685781,1,1,1.0
+shipp,2,1,43,4301,baseline,False,Decision Tree,GSM1685789,1,1,1.0
+shipp,2,1,43,4301,baseline,False,Decision Tree,GSM1685796,1,1,1.0
+shipp,2,1,43,4301,baseline,False,Decision Tree,GSM1685797,1,1,1.0
+shipp,2,1,43,4301,baseline,False,Decision Tree,GSM1685804,0,1,1.0
+shipp,2,1,43,4301,baseline,False,Decision Tree,GSM1685810,0,0,0.16666666666666666

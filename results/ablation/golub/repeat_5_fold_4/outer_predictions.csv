@@ -1,0 +1,43 @@
+dataset,repeat,outer_fold,outer_seed,inner_seed,selector,log2,classifier,patient_id,y_true,y_pred,y_score
+golub,5,4,46,4604,baseline,False,XGBoost,9,1,1,0.8309077024459839
+golub,5,4,46,4604,baseline,False,XGBoost,23,1,1,0.8309077024459839
+golub,5,4,46,4604,baseline,False,XGBoost,27,1,1,0.8309077024459839
+golub,5,4,46,4604,baseline,False,XGBoost,30,0,0,0.16724425554275513
+golub,5,4,46,4604,baseline,False,XGBoost,34,0,0,0.16724425554275513
+golub,5,4,46,4604,baseline,False,XGBoost,40,1,1,0.8309077024459839
+golub,5,4,46,4604,baseline,False,XGBoost,42,1,1,0.8309077024459839
+golub,5,4,46,4604,baseline,False,XGBoost,44,1,1,0.8309077024459839
+golub,5,4,46,4604,baseline,False,XGBoost,47,1,1,0.8309077024459839
+golub,5,4,46,4604,baseline,False,XGBoost,48,1,1,0.8309077024459839
+golub,5,4,46,4604,baseline,False,XGBoost,57,0,0,0.16724425554275513
+golub,5,4,46,4604,baseline,False,XGBoost,61,0,1,0.6544697284698486
+golub,5,4,46,4604,baseline,False,XGBoost,64,0,0,0.16724425554275513
+golub,5,4,46,4604,baseline,False,XGBoost,67,1,0,0.21993717551231384
+golub,5,4,46,4604,baseline,False,Linear SVM,9,1,1,0.622614177135241
+golub,5,4,46,4604,baseline,False,Linear SVM,23,1,1,0.8062913449468126
+golub,5,4,46,4604,baseline,False,Linear SVM,27,1,1,0.7789216304147584
+golub,5,4,46,4604,baseline,False,Linear SVM,30,0,0,-1.3678563871567093
+golub,5,4,46,4604,baseline,False,Linear SVM,34,0,0,-0.6835811988363294
+golub,5,4,46,4604,baseline,False,Linear SVM,40,1,0,-0.012707436247285764
+golub,5,4,46,4604,baseline,False,Linear SVM,42,1,1,0.37015833454544056
+golub,5,4,46,4604,baseline,False,Linear SVM,44,1,1,1.2333277431273664
+golub,5,4,46,4604,baseline,False,Linear SVM,47,1,1,0.19167036409767224
+golub,5,4,46,4604,baseline,False,Linear SVM,48,1,1,1.319845564339589
+golub,5,4,46,4604,baseline,False,Linear SVM,57,0,1,0.051810914531410346
+golub,5,4,46,4604,baseline,False,Linear SVM,61,0,0,-0.10303791110519334
+golub,5,4,46,4604,baseline,False,Linear SVM,64,0,0,-1.2027943182853218
+golub,5,4,46,4604,baseline,False,Linear SVM,67,1,1,0.29264425340693806
+golub,5,4,46,4604,baseline,False,Decision Tree,9,1,1,1.0
+golub,5,4,46,4604,baseline,False,Decision Tree,23,1,1,1.0
+golub,5,4,46,4604,baseline,False,Decision Tree,27,1,1,1.0
+golub,5,4,46,4604,baseline,False,Decision Tree,30,0,0,0.0
+golub,5,4,46,4604,baseline,False,Decision Tree,34,0,0,0.0
+golub,5,4,46,4604,baseline,False,Decision Tree,40,1,1,1.0
+golub,5,4,46,4604,baseline,False,Decision Tree,42,1,1,1.0
+golub,5,4,46,4604,baseline,False,Decision Tree,44,1,1,1.0
+golub,5,4,46,4604,baseline,False,Decision Tree,47,1,1,1.0
+golub,5,4,46,4604,baseline,False,Decision Tree,48,1,1,1.0
+golub,5,4,46,4604,baseline,False,Decision Tree,57,0,0,0.0
+golub,5,4,46,4604,baseline,False,Decision Tree,61,0,0,0.0
+golub,5,4,46,4604,baseline,False,Decision Tree,64,0,0,0.0
+golub,5,4,46,4604,baseline,False,Decision Tree,67,1,0,0.0

@@ -1,0 +1,967 @@
+dataset,repeat,outer_fold,outer_seed,inner_seed,classifier,selector,k,candidate_id,is_selected,patient_id,y_true,y_pred,y_score
+golub,2,3,43,4303,Decision Tree,anova,1.0,1,False,9,1,1,0.95
+golub,2,3,43,4303,Decision Tree,anova,1.0,1,False,15,1,1,0.95
+golub,2,3,43,4303,Decision Tree,anova,1.0,1,False,18,1,1,0.95
+golub,2,3,43,4303,Decision Tree,anova,1.0,1,False,21,1,1,0.95
+golub,2,3,43,4303,Decision Tree,anova,1.0,1,False,28,0,1,0.95
+golub,2,3,43,4303,Decision Tree,anova,1.0,1,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,1.0,1,False,32,0,1,0.95
+golub,2,3,43,4303,Decision Tree,anova,1.0,1,False,39,1,1,0.95
+golub,2,3,43,4303,Decision Tree,anova,1.0,1,False,46,1,1,0.95
+golub,2,3,43,4303,Decision Tree,anova,1.0,1,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,1.0,1,False,55,1,1,0.95
+golub,2,3,43,4303,Decision Tree,anova,1.0,1,False,61,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,1.0,1,False,67,1,1,0.95
+golub,2,3,43,4303,Decision Tree,anova,1.0,1,False,70,1,1,0.95
+golub,2,3,43,4303,Linear SVM,anova,1.0,3,False,9,1,1,0.9999999911753288
+golub,2,3,43,4303,Linear SVM,anova,1.0,3,False,15,1,1,0.9999999911753288
+golub,2,3,43,4303,Linear SVM,anova,1.0,3,False,18,1,1,0.9999999911753288
+golub,2,3,43,4303,Linear SVM,anova,1.0,3,False,21,1,1,0.9999999911753288
+golub,2,3,43,4303,Linear SVM,anova,1.0,3,False,28,0,1,0.9999999911753288
+golub,2,3,43,4303,Linear SVM,anova,1.0,3,False,31,0,0,-1.0002263218631229
+golub,2,3,43,4303,Linear SVM,anova,1.0,3,False,32,0,1,0.28810858987482635
+golub,2,3,43,4303,Linear SVM,anova,1.0,3,False,39,1,1,0.9999999911753288
+golub,2,3,43,4303,Linear SVM,anova,1.0,3,False,46,1,1,0.9999999911753288
+golub,2,3,43,4303,Linear SVM,anova,1.0,3,False,54,0,0,-0.9631851149217595
+golub,2,3,43,4303,Linear SVM,anova,1.0,3,False,55,1,1,0.9999999911753288
+golub,2,3,43,4303,Linear SVM,anova,1.0,3,False,61,0,0,-0.701569534173145
+golub,2,3,43,4303,Linear SVM,anova,1.0,3,False,67,1,1,0.26799277872473387
+golub,2,3,43,4303,Linear SVM,anova,1.0,3,False,70,1,1,0.9999999911753288
+golub,2,3,43,4303,XGBoost,anova,1.0,1,True,9,1,1,0.782681941986084
+golub,2,3,43,4303,XGBoost,anova,1.0,1,True,15,1,1,0.782681941986084
+golub,2,3,43,4303,XGBoost,anova,1.0,1,True,18,1,1,0.782681941986084
+golub,2,3,43,4303,XGBoost,anova,1.0,1,True,21,1,1,0.782681941986084
+golub,2,3,43,4303,XGBoost,anova,1.0,1,True,28,0,1,0.782681941986084
+golub,2,3,43,4303,XGBoost,anova,1.0,1,True,31,0,0,0.1632114201784134
+golub,2,3,43,4303,XGBoost,anova,1.0,1,True,32,0,1,0.7398011088371277
+golub,2,3,43,4303,XGBoost,anova,1.0,1,True,39,1,1,0.782681941986084
+golub,2,3,43,4303,XGBoost,anova,1.0,1,True,46,1,1,0.782681941986084
+golub,2,3,43,4303,XGBoost,anova,1.0,1,True,54,0,0,0.1632114201784134
+golub,2,3,43,4303,XGBoost,anova,1.0,1,True,55,1,1,0.782681941986084
+golub,2,3,43,4303,XGBoost,anova,1.0,1,True,61,0,0,0.1632114201784134
+golub,2,3,43,4303,XGBoost,anova,1.0,1,True,67,1,1,0.7398011088371277
+golub,2,3,43,4303,XGBoost,anova,1.0,1,True,70,1,1,0.782681941986084
+golub,2,3,43,4303,Decision Tree,anova,2.0,1,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,2.0,1,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,2.0,1,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,2.0,1,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,2.0,1,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,2.0,1,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,2.0,1,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,2.0,1,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,2.0,1,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,2.0,1,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,2.0,1,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,2.0,1,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,2.0,1,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,2.0,1,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,anova,2.0,3,False,9,1,1,1.0920913707998148
+golub,2,3,43,4303,Linear SVM,anova,2.0,3,False,15,1,1,1.4330287041616607
+golub,2,3,43,4303,Linear SVM,anova,2.0,3,False,18,1,1,1.7173823184224688
+golub,2,3,43,4303,Linear SVM,anova,2.0,3,False,21,1,1,1.7392440537864886
+golub,2,3,43,4303,Linear SVM,anova,2.0,3,False,28,0,1,0.8257639182142636
+golub,2,3,43,4303,Linear SVM,anova,2.0,3,False,31,0,0,-1.1290529375792415
+golub,2,3,43,4303,Linear SVM,anova,2.0,3,False,32,0,0,-0.27433589310192963
+golub,2,3,43,4303,Linear SVM,anova,2.0,3,False,39,1,1,1.7392440537864886
+golub,2,3,43,4303,Linear SVM,anova,2.0,3,False,46,1,1,1.533704212229758
+golub,2,3,43,4303,Linear SVM,anova,2.0,3,False,54,0,0,-1.1914150364451614
+golub,2,3,43,4303,Linear SVM,anova,2.0,3,False,55,1,1,1.076904196049819
+golub,2,3,43,4303,Linear SVM,anova,2.0,3,False,61,0,1,0.032129878683163415
+golub,2,3,43,4303,Linear SVM,anova,2.0,3,False,67,1,1,0.11768609216444392
+golub,2,3,43,4303,Linear SVM,anova,2.0,3,False,70,1,1,1.1702272831909621
+golub,2,3,43,4303,XGBoost,anova,2.0,28,False,9,1,1,0.9327989816665649
+golub,2,3,43,4303,XGBoost,anova,2.0,28,False,15,1,1,0.9327989816665649
+golub,2,3,43,4303,XGBoost,anova,2.0,28,False,18,1,1,0.9327989816665649
+golub,2,3,43,4303,XGBoost,anova,2.0,28,False,21,1,1,0.9327989816665649
+golub,2,3,43,4303,XGBoost,anova,2.0,28,False,28,0,1,0.9327989816665649
+golub,2,3,43,4303,XGBoost,anova,2.0,28,False,31,0,0,0.13436263799667358
+golub,2,3,43,4303,XGBoost,anova,2.0,28,False,32,0,0,0.13436263799667358
+golub,2,3,43,4303,XGBoost,anova,2.0,28,False,39,1,1,0.9327989816665649
+golub,2,3,43,4303,XGBoost,anova,2.0,28,False,46,1,1,0.9327989816665649
+golub,2,3,43,4303,XGBoost,anova,2.0,28,False,54,0,0,0.13436263799667358
+golub,2,3,43,4303,XGBoost,anova,2.0,28,False,55,1,1,0.9327989816665649
+golub,2,3,43,4303,XGBoost,anova,2.0,28,False,61,0,1,0.9327989816665649
+golub,2,3,43,4303,XGBoost,anova,2.0,28,False,67,1,0,0.13436263799667358
+golub,2,3,43,4303,XGBoost,anova,2.0,28,False,70,1,1,0.9327989816665649
+golub,2,3,43,4303,Decision Tree,anova,4.0,1,True,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,4.0,1,True,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,4.0,1,True,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,4.0,1,True,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,4.0,1,True,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,4.0,1,True,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,4.0,1,True,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,4.0,1,True,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,4.0,1,True,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,4.0,1,True,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,4.0,1,True,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,4.0,1,True,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,4.0,1,True,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,4.0,1,True,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,anova,4.0,2,True,9,1,1,0.6350208281195096
+golub,2,3,43,4303,Linear SVM,anova,4.0,2,True,15,1,1,1.0775100832799538
+golub,2,3,43,4303,Linear SVM,anova,4.0,2,True,18,1,1,0.44193982953064714
+golub,2,3,43,4303,Linear SVM,anova,4.0,2,True,21,1,1,1.0832316107059319
+golub,2,3,43,4303,Linear SVM,anova,4.0,2,True,28,0,0,-0.07358063298459977
+golub,2,3,43,4303,Linear SVM,anova,4.0,2,True,31,0,0,-0.8590941264384699
+golub,2,3,43,4303,Linear SVM,anova,4.0,2,True,32,0,0,-0.0037314589438583456
+golub,2,3,43,4303,Linear SVM,anova,4.0,2,True,39,1,1,1.1369540155756699
+golub,2,3,43,4303,Linear SVM,anova,4.0,2,True,46,1,1,1.2340445264618387
+golub,2,3,43,4303,Linear SVM,anova,4.0,2,True,54,0,0,-1.0409050801146589
+golub,2,3,43,4303,Linear SVM,anova,4.0,2,True,55,1,1,0.8542499347689883
+golub,2,3,43,4303,Linear SVM,anova,4.0,2,True,61,0,0,-0.508328857492754
+golub,2,3,43,4303,Linear SVM,anova,4.0,2,True,67,1,0,-0.08319690329717777
+golub,2,3,43,4303,Linear SVM,anova,4.0,2,True,70,1,1,0.8240244063271391
+golub,2,3,43,4303,XGBoost,anova,4.0,1,False,9,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,4.0,1,False,15,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,4.0,1,False,18,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,4.0,1,False,21,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,4.0,1,False,28,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,4.0,1,False,31,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,4.0,1,False,32,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,4.0,1,False,39,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,4.0,1,False,46,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,4.0,1,False,54,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,4.0,1,False,55,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,4.0,1,False,61,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,4.0,1,False,67,1,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,4.0,1,False,70,1,1,0.8194374442100525
+golub,2,3,43,4303,Decision Tree,anova,8.0,1,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,8.0,1,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,8.0,1,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,8.0,1,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,8.0,1,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,8.0,1,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,8.0,1,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,8.0,1,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,8.0,1,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,8.0,1,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,8.0,1,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,8.0,1,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,8.0,1,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,8.0,1,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,anova,8.0,1,False,9,1,1,1.124772718909439
+golub,2,3,43,4303,Linear SVM,anova,8.0,1,False,15,1,1,1.554311168667284
+golub,2,3,43,4303,Linear SVM,anova,8.0,1,False,18,1,1,1.0062316807631884
+golub,2,3,43,4303,Linear SVM,anova,8.0,1,False,21,1,1,1.4426595954716044
+golub,2,3,43,4303,Linear SVM,anova,8.0,1,False,28,0,1,0.13624232608701026
+golub,2,3,43,4303,Linear SVM,anova,8.0,1,False,31,0,0,-0.6907979168047076
+golub,2,3,43,4303,Linear SVM,anova,8.0,1,False,32,0,1,0.16184192625039934
+golub,2,3,43,4303,Linear SVM,anova,8.0,1,False,39,1,1,1.3890100451990568
+golub,2,3,43,4303,Linear SVM,anova,8.0,1,False,46,1,1,1.673618785553742
+golub,2,3,43,4303,Linear SVM,anova,8.0,1,False,54,0,0,-0.6740873619548433
+golub,2,3,43,4303,Linear SVM,anova,8.0,1,False,55,1,1,1.0222232481119957
+golub,2,3,43,4303,Linear SVM,anova,8.0,1,False,61,0,0,-0.17014436359347052
+golub,2,3,43,4303,Linear SVM,anova,8.0,1,False,67,1,1,0.18302459659107
+golub,2,3,43,4303,Linear SVM,anova,8.0,1,False,70,1,1,1.1121450154538515
+golub,2,3,43,4303,XGBoost,anova,8.0,1,False,9,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,8.0,1,False,15,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,8.0,1,False,18,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,8.0,1,False,21,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,8.0,1,False,28,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,8.0,1,False,31,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,8.0,1,False,32,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,8.0,1,False,39,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,8.0,1,False,46,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,8.0,1,False,54,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,8.0,1,False,55,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,8.0,1,False,61,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,8.0,1,False,67,1,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,8.0,1,False,70,1,1,0.8194374442100525
+golub,2,3,43,4303,Decision Tree,anova,16.0,46,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,16.0,46,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,16.0,46,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,16.0,46,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,16.0,46,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,16.0,46,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,16.0,46,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,16.0,46,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,16.0,46,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,16.0,46,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,16.0,46,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,16.0,46,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,16.0,46,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,16.0,46,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,anova,16.0,1,False,9,1,1,1.75197712763031
+golub,2,3,43,4303,Linear SVM,anova,16.0,1,False,15,1,1,1.616424154301451
+golub,2,3,43,4303,Linear SVM,anova,16.0,1,False,18,1,1,0.7176191308921605
+golub,2,3,43,4303,Linear SVM,anova,16.0,1,False,21,1,1,1.3839612729404593
+golub,2,3,43,4303,Linear SVM,anova,16.0,1,False,28,0,0,-0.1123084777030744
+golub,2,3,43,4303,Linear SVM,anova,16.0,1,False,31,0,0,-0.8529718226213517
+golub,2,3,43,4303,Linear SVM,anova,16.0,1,False,32,0,1,0.039775464553229056
+golub,2,3,43,4303,Linear SVM,anova,16.0,1,False,39,1,1,1.5493800901750605
+golub,2,3,43,4303,Linear SVM,anova,16.0,1,False,46,1,1,1.5704839340734948
+golub,2,3,43,4303,Linear SVM,anova,16.0,1,False,54,0,0,-0.8819658171281813
+golub,2,3,43,4303,Linear SVM,anova,16.0,1,False,55,1,1,0.87457785515434
+golub,2,3,43,4303,Linear SVM,anova,16.0,1,False,61,0,0,-0.3064936982776866
+golub,2,3,43,4303,Linear SVM,anova,16.0,1,False,67,1,1,0.24691060107262244
+golub,2,3,43,4303,Linear SVM,anova,16.0,1,False,70,1,1,1.0061846705703028
+golub,2,3,43,4303,XGBoost,anova,16.0,1,False,9,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,16.0,1,False,15,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,16.0,1,False,18,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,16.0,1,False,21,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,16.0,1,False,28,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,16.0,1,False,31,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,16.0,1,False,32,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,16.0,1,False,39,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,16.0,1,False,46,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,16.0,1,False,54,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,16.0,1,False,55,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,16.0,1,False,61,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,16.0,1,False,67,1,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,16.0,1,False,70,1,1,0.8194374442100525
+golub,2,3,43,4303,Decision Tree,anova,32.0,31,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,32.0,31,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,32.0,31,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,32.0,31,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,32.0,31,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,32.0,31,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,32.0,31,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,32.0,31,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,32.0,31,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,32.0,31,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,32.0,31,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,32.0,31,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,32.0,31,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,32.0,31,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,anova,32.0,1,False,9,1,1,1.8256150999713103
+golub,2,3,43,4303,Linear SVM,anova,32.0,1,False,15,1,1,1.7048140811291197
+golub,2,3,43,4303,Linear SVM,anova,32.0,1,False,18,1,1,0.9060114746685264
+golub,2,3,43,4303,Linear SVM,anova,32.0,1,False,21,1,1,1.475215053246389
+golub,2,3,43,4303,Linear SVM,anova,32.0,1,False,28,0,1,0.027153904896974668
+golub,2,3,43,4303,Linear SVM,anova,32.0,1,False,31,0,0,-0.7209486102994197
+golub,2,3,43,4303,Linear SVM,anova,32.0,1,False,32,0,1,0.19318951148488123
+golub,2,3,43,4303,Linear SVM,anova,32.0,1,False,39,1,1,1.5898402092263848
+golub,2,3,43,4303,Linear SVM,anova,32.0,1,False,46,1,1,1.6595427459732988
+golub,2,3,43,4303,Linear SVM,anova,32.0,1,False,54,0,0,-0.7896049898183336
+golub,2,3,43,4303,Linear SVM,anova,32.0,1,False,55,1,1,0.7122392455871933
+golub,2,3,43,4303,Linear SVM,anova,32.0,1,False,61,0,0,-0.25319425298443154
+golub,2,3,43,4303,Linear SVM,anova,32.0,1,False,67,1,1,0.41850877839156797
+golub,2,3,43,4303,Linear SVM,anova,32.0,1,False,70,1,1,1.0937530899501937
+golub,2,3,43,4303,XGBoost,anova,32.0,1,False,9,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,32.0,1,False,15,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,32.0,1,False,18,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,32.0,1,False,21,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,32.0,1,False,28,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,32.0,1,False,31,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,32.0,1,False,32,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,32.0,1,False,39,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,32.0,1,False,46,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,32.0,1,False,54,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,32.0,1,False,55,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,32.0,1,False,61,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,32.0,1,False,67,1,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,32.0,1,False,70,1,1,0.8194374442100525
+golub,2,3,43,4303,Decision Tree,anova,64.0,1,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,64.0,1,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,64.0,1,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,64.0,1,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,64.0,1,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,64.0,1,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,64.0,1,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,64.0,1,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,64.0,1,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,64.0,1,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,64.0,1,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,64.0,1,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,64.0,1,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,64.0,1,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,anova,64.0,1,False,9,1,1,2.196568674350693
+golub,2,3,43,4303,Linear SVM,anova,64.0,1,False,15,1,1,2.1141853629116243
+golub,2,3,43,4303,Linear SVM,anova,64.0,1,False,18,1,1,0.6346053250670108
+golub,2,3,43,4303,Linear SVM,anova,64.0,1,False,21,1,1,1.4207965492310861
+golub,2,3,43,4303,Linear SVM,anova,64.0,1,False,28,0,0,-0.030654171499359006
+golub,2,3,43,4303,Linear SVM,anova,64.0,1,False,31,0,0,-0.7504478049905673
+golub,2,3,43,4303,Linear SVM,anova,64.0,1,False,32,0,1,0.1583678497913681
+golub,2,3,43,4303,Linear SVM,anova,64.0,1,False,39,1,1,1.554541800512763
+golub,2,3,43,4303,Linear SVM,anova,64.0,1,False,46,1,1,1.7552882724642531
+golub,2,3,43,4303,Linear SVM,anova,64.0,1,False,54,0,0,-0.5099446108827618
+golub,2,3,43,4303,Linear SVM,anova,64.0,1,False,55,1,1,0.6914192635256248
+golub,2,3,43,4303,Linear SVM,anova,64.0,1,False,61,0,0,-0.25281470691853625
+golub,2,3,43,4303,Linear SVM,anova,64.0,1,False,67,1,1,0.5177624007821999
+golub,2,3,43,4303,Linear SVM,anova,64.0,1,False,70,1,1,1.1754486398120783
+golub,2,3,43,4303,XGBoost,anova,64.0,1,False,9,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,64.0,1,False,15,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,64.0,1,False,18,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,64.0,1,False,21,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,64.0,1,False,28,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,64.0,1,False,31,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,64.0,1,False,32,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,64.0,1,False,39,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,64.0,1,False,46,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,64.0,1,False,54,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,64.0,1,False,55,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,64.0,1,False,61,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,64.0,1,False,67,1,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,64.0,1,False,70,1,1,0.8194374442100525
+golub,2,3,43,4303,Decision Tree,anova,128.0,1,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,128.0,1,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,128.0,1,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,128.0,1,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,128.0,1,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,128.0,1,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,128.0,1,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,128.0,1,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,128.0,1,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,128.0,1,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,128.0,1,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,128.0,1,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,128.0,1,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,128.0,1,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,anova,128.0,1,False,9,1,1,1.8661673238362
+golub,2,3,43,4303,Linear SVM,anova,128.0,1,False,15,1,1,2.1051261115014177
+golub,2,3,43,4303,Linear SVM,anova,128.0,1,False,18,1,1,0.5113742157043083
+golub,2,3,43,4303,Linear SVM,anova,128.0,1,False,21,1,1,1.2808203124073625
+golub,2,3,43,4303,Linear SVM,anova,128.0,1,False,28,0,0,-0.17536491185805947
+golub,2,3,43,4303,Linear SVM,anova,128.0,1,False,31,0,0,-0.8306929068008152
+golub,2,3,43,4303,Linear SVM,anova,128.0,1,False,32,0,1,0.14955680340017607
+golub,2,3,43,4303,Linear SVM,anova,128.0,1,False,39,1,1,1.4434394860953719
+golub,2,3,43,4303,Linear SVM,anova,128.0,1,False,46,1,1,1.6046852469960737
+golub,2,3,43,4303,Linear SVM,anova,128.0,1,False,54,0,0,-0.6075879234816634
+golub,2,3,43,4303,Linear SVM,anova,128.0,1,False,55,1,1,0.3866954346391823
+golub,2,3,43,4303,Linear SVM,anova,128.0,1,False,61,0,0,-0.3478106618140483
+golub,2,3,43,4303,Linear SVM,anova,128.0,1,False,67,1,1,0.3704378810808452
+golub,2,3,43,4303,Linear SVM,anova,128.0,1,False,70,1,1,0.844785950331526
+golub,2,3,43,4303,XGBoost,anova,128.0,1,False,9,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,128.0,1,False,15,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,128.0,1,False,18,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,128.0,1,False,21,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,128.0,1,False,28,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,128.0,1,False,31,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,128.0,1,False,32,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,128.0,1,False,39,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,128.0,1,False,46,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,128.0,1,False,54,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,128.0,1,False,55,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,128.0,1,False,61,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,128.0,1,False,67,1,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,128.0,1,False,70,1,1,0.8194374442100525
+golub,2,3,43,4303,Decision Tree,anova,256.0,31,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,256.0,31,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,256.0,31,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,256.0,31,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,256.0,31,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,256.0,31,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,256.0,31,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,256.0,31,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,256.0,31,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,256.0,31,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,256.0,31,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,256.0,31,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,256.0,31,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,256.0,31,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,anova,256.0,1,False,9,1,1,1.7212737151126967
+golub,2,3,43,4303,Linear SVM,anova,256.0,1,False,15,1,1,2.0743642563603633
+golub,2,3,43,4303,Linear SVM,anova,256.0,1,False,18,1,1,0.573864236103052
+golub,2,3,43,4303,Linear SVM,anova,256.0,1,False,21,1,1,1.2888140036175306
+golub,2,3,43,4303,Linear SVM,anova,256.0,1,False,28,0,0,-0.2941810343333041
+golub,2,3,43,4303,Linear SVM,anova,256.0,1,False,31,0,0,-0.7559499883654859
+golub,2,3,43,4303,Linear SVM,anova,256.0,1,False,32,0,1,0.15352471227522352
+golub,2,3,43,4303,Linear SVM,anova,256.0,1,False,39,1,1,1.5004432300943815
+golub,2,3,43,4303,Linear SVM,anova,256.0,1,False,46,1,1,1.5662507618737718
+golub,2,3,43,4303,Linear SVM,anova,256.0,1,False,54,0,0,-0.6993518806910461
+golub,2,3,43,4303,Linear SVM,anova,256.0,1,False,55,1,1,0.3852154583224248
+golub,2,3,43,4303,Linear SVM,anova,256.0,1,False,61,0,0,-0.3505849139464102
+golub,2,3,43,4303,Linear SVM,anova,256.0,1,False,67,1,1,0.2053874311321675
+golub,2,3,43,4303,Linear SVM,anova,256.0,1,False,70,1,1,0.8527671565716841
+golub,2,3,43,4303,XGBoost,anova,256.0,1,False,9,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,256.0,1,False,15,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,256.0,1,False,18,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,256.0,1,False,21,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,256.0,1,False,28,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,256.0,1,False,31,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,256.0,1,False,32,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,256.0,1,False,39,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,256.0,1,False,46,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,256.0,1,False,54,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,256.0,1,False,55,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,256.0,1,False,61,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,256.0,1,False,67,1,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,256.0,1,False,70,1,1,0.8194374442100525
+golub,2,3,43,4303,Decision Tree,anova,512.0,31,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,512.0,31,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,512.0,31,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,512.0,31,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,512.0,31,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,512.0,31,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,512.0,31,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,512.0,31,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,512.0,31,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,512.0,31,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,512.0,31,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,512.0,31,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,512.0,31,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,512.0,31,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,anova,512.0,1,False,9,1,1,1.6532878692151554
+golub,2,3,43,4303,Linear SVM,anova,512.0,1,False,15,1,1,1.9693276750823423
+golub,2,3,43,4303,Linear SVM,anova,512.0,1,False,18,1,1,0.5768936485647294
+golub,2,3,43,4303,Linear SVM,anova,512.0,1,False,21,1,1,1.1494641981218432
+golub,2,3,43,4303,Linear SVM,anova,512.0,1,False,28,0,0,-0.3982198296618281
+golub,2,3,43,4303,Linear SVM,anova,512.0,1,False,31,0,0,-0.6267483577715005
+golub,2,3,43,4303,Linear SVM,anova,512.0,1,False,32,0,1,0.0901420956914794
+golub,2,3,43,4303,Linear SVM,anova,512.0,1,False,39,1,1,1.2716693992926742
+golub,2,3,43,4303,Linear SVM,anova,512.0,1,False,46,1,1,1.4088547506229283
+golub,2,3,43,4303,Linear SVM,anova,512.0,1,False,54,0,0,-0.5045674458860541
+golub,2,3,43,4303,Linear SVM,anova,512.0,1,False,55,1,1,0.42975603653617767
+golub,2,3,43,4303,Linear SVM,anova,512.0,1,False,61,0,0,-0.3604046390715303
+golub,2,3,43,4303,Linear SVM,anova,512.0,1,False,67,1,1,0.12567352379329955
+golub,2,3,43,4303,Linear SVM,anova,512.0,1,False,70,1,1,0.8632957484337518
+golub,2,3,43,4303,XGBoost,anova,512.0,1,False,9,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,512.0,1,False,15,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,512.0,1,False,18,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,512.0,1,False,21,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,512.0,1,False,28,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,512.0,1,False,31,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,512.0,1,False,32,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,512.0,1,False,39,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,512.0,1,False,46,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,512.0,1,False,54,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,512.0,1,False,55,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,512.0,1,False,61,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,512.0,1,False,67,1,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,512.0,1,False,70,1,1,0.8194374442100525
+golub,2,3,43,4303,Decision Tree,anova,1024.0,31,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,1024.0,31,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,1024.0,31,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,1024.0,31,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,1024.0,31,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,1024.0,31,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,1024.0,31,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,1024.0,31,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,1024.0,31,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,1024.0,31,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,1024.0,31,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,1024.0,31,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,anova,1024.0,31,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,anova,1024.0,31,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,anova,1024.0,1,False,9,1,1,1.4073417940918562
+golub,2,3,43,4303,Linear SVM,anova,1024.0,1,False,15,1,1,1.8694253217909216
+golub,2,3,43,4303,Linear SVM,anova,1024.0,1,False,18,1,1,0.5695657510809315
+golub,2,3,43,4303,Linear SVM,anova,1024.0,1,False,21,1,1,1.2938543467399688
+golub,2,3,43,4303,Linear SVM,anova,1024.0,1,False,28,0,0,-0.31500030750635016
+golub,2,3,43,4303,Linear SVM,anova,1024.0,1,False,31,0,0,-0.6451152582440616
+golub,2,3,43,4303,Linear SVM,anova,1024.0,1,False,32,0,0,-0.07508311000179774
+golub,2,3,43,4303,Linear SVM,anova,1024.0,1,False,39,1,1,1.1937630537250068
+golub,2,3,43,4303,Linear SVM,anova,1024.0,1,False,46,1,1,1.3274772625119255
+golub,2,3,43,4303,Linear SVM,anova,1024.0,1,False,54,0,0,-0.4746991589949591
+golub,2,3,43,4303,Linear SVM,anova,1024.0,1,False,55,1,1,0.3549166968617965
+golub,2,3,43,4303,Linear SVM,anova,1024.0,1,False,61,0,0,-0.30470050571533663
+golub,2,3,43,4303,Linear SVM,anova,1024.0,1,False,67,1,1,0.16722860985540416
+golub,2,3,43,4303,Linear SVM,anova,1024.0,1,False,70,1,1,0.9035620992244315
+golub,2,3,43,4303,XGBoost,anova,1024.0,1,False,9,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,1024.0,1,False,15,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,1024.0,1,False,18,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,1024.0,1,False,21,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,1024.0,1,False,28,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,1024.0,1,False,31,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,1024.0,1,False,32,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,1024.0,1,False,39,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,1024.0,1,False,46,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,1024.0,1,False,54,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,1024.0,1,False,55,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,1024.0,1,False,61,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,anova,1024.0,1,False,67,1,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,anova,1024.0,1,False,70,1,1,0.8194374442100525
+golub,2,3,43,4303,Decision Tree,baseline,,46,True,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,baseline,,46,True,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,baseline,,46,True,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,baseline,,46,True,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,baseline,,46,True,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,baseline,,46,True,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,baseline,,46,True,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,baseline,,46,True,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,baseline,,46,True,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,baseline,,46,True,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,baseline,,46,True,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,baseline,,46,True,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,baseline,,46,True,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,baseline,,46,True,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,baseline,,1,True,9,1,1,0.9106277885334015
+golub,2,3,43,4303,Linear SVM,baseline,,1,True,15,1,1,1.3681612750077206
+golub,2,3,43,4303,Linear SVM,baseline,,1,True,18,1,1,0.14331367193249833
+golub,2,3,43,4303,Linear SVM,baseline,,1,True,21,1,1,0.9884957288920431
+golub,2,3,43,4303,Linear SVM,baseline,,1,True,28,0,0,-0.24065948548891752
+golub,2,3,43,4303,Linear SVM,baseline,,1,True,31,0,0,-0.44819120905345283
+golub,2,3,43,4303,Linear SVM,baseline,,1,True,32,0,1,0.0034087108780515574
+golub,2,3,43,4303,Linear SVM,baseline,,1,True,39,1,1,0.9248643378281545
+golub,2,3,43,4303,Linear SVM,baseline,,1,True,46,1,1,0.931415195078588
+golub,2,3,43,4303,Linear SVM,baseline,,1,True,54,0,0,-0.43568259917347146
+golub,2,3,43,4303,Linear SVM,baseline,,1,True,55,1,1,0.297487123144632
+golub,2,3,43,4303,Linear SVM,baseline,,1,True,61,0,0,-0.04622694249069381
+golub,2,3,43,4303,Linear SVM,baseline,,1,True,67,1,1,0.0819931168126995
+golub,2,3,43,4303,Linear SVM,baseline,,1,True,70,1,1,0.7801701273279693
+golub,2,3,43,4303,XGBoost,baseline,,1,True,9,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,baseline,,1,True,15,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,baseline,,1,True,18,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,baseline,,1,True,21,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,baseline,,1,True,28,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,baseline,,1,True,31,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,baseline,,1,True,32,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,baseline,,1,True,39,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,baseline,,1,True,46,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,baseline,,1,True,54,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,baseline,,1,True,55,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,baseline,,1,True,61,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,baseline,,1,True,67,1,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,baseline,,1,True,70,1,1,0.8194374442100525
+golub,2,3,43,4303,Decision Tree,rfe,1.0,1,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,1.0,1,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,1.0,1,False,18,1,0,0.09090909090909091
+golub,2,3,43,4303,Decision Tree,rfe,1.0,1,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,1.0,1,False,28,0,0,0.09090909090909091
+golub,2,3,43,4303,Decision Tree,rfe,1.0,1,False,31,0,0,0.09090909090909091
+golub,2,3,43,4303,Decision Tree,rfe,1.0,1,False,32,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,1.0,1,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,1.0,1,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,1.0,1,False,54,0,0,0.09090909090909091
+golub,2,3,43,4303,Decision Tree,rfe,1.0,1,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,1.0,1,False,61,0,0,0.09090909090909091
+golub,2,3,43,4303,Decision Tree,rfe,1.0,1,False,67,1,0,0.09090909090909091
+golub,2,3,43,4303,Decision Tree,rfe,1.0,1,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,rfe,1.0,6,False,9,1,1,0.8733880468926714
+golub,2,3,43,4303,Linear SVM,rfe,1.0,6,False,15,1,1,2.7003157240811624
+golub,2,3,43,4303,Linear SVM,rfe,1.0,6,False,18,1,0,-4.273477888479732
+golub,2,3,43,4303,Linear SVM,rfe,1.0,6,False,21,1,1,1.2061872675177288
+golub,2,3,43,4303,Linear SVM,rfe,1.0,6,False,28,0,0,-4.273477888479732
+golub,2,3,43,4303,Linear SVM,rfe,1.0,6,False,31,0,0,-0.685135559118803
+golub,2,3,43,4303,Linear SVM,rfe,1.0,6,False,32,0,1,0.7762723877443494
+golub,2,3,43,4303,Linear SVM,rfe,1.0,6,False,39,1,1,3.097727453170456
+golub,2,3,43,4303,Linear SVM,rfe,1.0,6,False,46,1,1,2.5264684535580404
+golub,2,3,43,4303,Linear SVM,rfe,1.0,6,False,54,0,0,-4.273477888479732
+golub,2,3,43,4303,Linear SVM,rfe,1.0,6,False,55,1,1,1.039428880537872
+golub,2,3,43,4303,Linear SVM,rfe,1.0,6,False,61,0,0,-1.3586137946601973
+golub,2,3,43,4303,Linear SVM,rfe,1.0,6,False,67,1,0,-4.273477888479732
+golub,2,3,43,4303,Linear SVM,rfe,1.0,6,False,70,1,1,1.07614153211179
+golub,2,3,43,4303,XGBoost,rfe,1.0,1,True,9,1,1,0.8330951929092407
+golub,2,3,43,4303,XGBoost,rfe,1.0,1,True,15,1,1,0.8330951929092407
+golub,2,3,43,4303,XGBoost,rfe,1.0,1,True,18,1,0,0.19598697125911713
+golub,2,3,43,4303,XGBoost,rfe,1.0,1,True,21,1,1,0.8330951929092407
+golub,2,3,43,4303,XGBoost,rfe,1.0,1,True,28,0,0,0.19598697125911713
+golub,2,3,43,4303,XGBoost,rfe,1.0,1,True,31,0,0,0.19598697125911713
+golub,2,3,43,4303,XGBoost,rfe,1.0,1,True,32,0,1,0.8330951929092407
+golub,2,3,43,4303,XGBoost,rfe,1.0,1,True,39,1,1,0.8330951929092407
+golub,2,3,43,4303,XGBoost,rfe,1.0,1,True,46,1,1,0.8330951929092407
+golub,2,3,43,4303,XGBoost,rfe,1.0,1,True,54,0,0,0.19598697125911713
+golub,2,3,43,4303,XGBoost,rfe,1.0,1,True,55,1,1,0.8330951929092407
+golub,2,3,43,4303,XGBoost,rfe,1.0,1,True,61,0,0,0.19598697125911713
+golub,2,3,43,4303,XGBoost,rfe,1.0,1,True,67,1,0,0.19598697125911713
+golub,2,3,43,4303,XGBoost,rfe,1.0,1,True,70,1,1,0.8330951929092407
+golub,2,3,43,4303,Decision Tree,rfe,2.0,1,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,2.0,1,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,2.0,1,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,2.0,1,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,2.0,1,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,2.0,1,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,2.0,1,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,2.0,1,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,2.0,1,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,2.0,1,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,2.0,1,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,2.0,1,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,2.0,1,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,2.0,1,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,rfe,2.0,6,False,9,1,1,1.350293430338728
+golub,2,3,43,4303,Linear SVM,rfe,2.0,6,False,15,1,1,3.3367354295796665
+golub,2,3,43,4303,Linear SVM,rfe,2.0,6,False,18,1,0,-0.13405288602533627
+golub,2,3,43,4303,Linear SVM,rfe,2.0,6,False,21,1,1,3.229160473494354
+golub,2,3,43,4303,Linear SVM,rfe,2.0,6,False,28,0,0,-2.445996287558512
+golub,2,3,43,4303,Linear SVM,rfe,2.0,6,False,31,0,0,-1.4160612696668387
+golub,2,3,43,4303,Linear SVM,rfe,2.0,6,False,32,0,0,-0.8514801819162641
+golub,2,3,43,4303,Linear SVM,rfe,2.0,6,False,39,1,1,4.370549129583122
+golub,2,3,43,4303,Linear SVM,rfe,2.0,6,False,46,1,1,3.4928819082480542
+golub,2,3,43,4303,Linear SVM,rfe,2.0,6,False,54,0,0,-3.81587525140238
+golub,2,3,43,4303,Linear SVM,rfe,2.0,6,False,55,1,1,1.4111054426831504
+golub,2,3,43,4303,Linear SVM,rfe,2.0,6,False,61,0,1,0.6011569137541104
+golub,2,3,43,4303,Linear SVM,rfe,2.0,6,False,67,1,0,-2.8425277247816734
+golub,2,3,43,4303,Linear SVM,rfe,2.0,6,False,70,1,1,1.6752428491939886
+golub,2,3,43,4303,XGBoost,rfe,2.0,17,False,9,1,1,0.948235809803009
+golub,2,3,43,4303,XGBoost,rfe,2.0,17,False,15,1,1,0.948235809803009
+golub,2,3,43,4303,XGBoost,rfe,2.0,17,False,18,1,1,0.948235809803009
+golub,2,3,43,4303,XGBoost,rfe,2.0,17,False,21,1,1,0.948235809803009
+golub,2,3,43,4303,XGBoost,rfe,2.0,17,False,28,0,1,0.948235809803009
+golub,2,3,43,4303,XGBoost,rfe,2.0,17,False,31,0,0,0.051764216274023056
+golub,2,3,43,4303,XGBoost,rfe,2.0,17,False,32,0,0,0.051764216274023056
+golub,2,3,43,4303,XGBoost,rfe,2.0,17,False,39,1,1,0.948235809803009
+golub,2,3,43,4303,XGBoost,rfe,2.0,17,False,46,1,1,0.948235809803009
+golub,2,3,43,4303,XGBoost,rfe,2.0,17,False,54,0,0,0.051764216274023056
+golub,2,3,43,4303,XGBoost,rfe,2.0,17,False,55,1,1,0.948235809803009
+golub,2,3,43,4303,XGBoost,rfe,2.0,17,False,61,0,1,0.948235809803009
+golub,2,3,43,4303,XGBoost,rfe,2.0,17,False,67,1,0,0.051764216274023056
+golub,2,3,43,4303,XGBoost,rfe,2.0,17,False,70,1,1,0.948235809803009
+golub,2,3,43,4303,Decision Tree,rfe,4.0,4,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,4.0,4,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,4.0,4,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,4.0,4,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,4.0,4,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,4.0,4,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,4.0,4,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,4.0,4,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,4.0,4,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,4.0,4,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,4.0,4,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,4.0,4,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,4.0,4,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,4.0,4,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,rfe,4.0,2,False,9,1,1,0.49843682465205696
+golub,2,3,43,4303,Linear SVM,rfe,4.0,2,False,15,1,1,0.7599450523444076
+golub,2,3,43,4303,Linear SVM,rfe,4.0,2,False,18,1,1,0.09455613998449854
+golub,2,3,43,4303,Linear SVM,rfe,4.0,2,False,21,1,1,0.8767915196191791
+golub,2,3,43,4303,Linear SVM,rfe,4.0,2,False,28,0,0,-0.7120547833893683
+golub,2,3,43,4303,Linear SVM,rfe,4.0,2,False,31,0,0,-0.5697380614314776
+golub,2,3,43,4303,Linear SVM,rfe,4.0,2,False,32,0,0,-0.5130970120312899
+golub,2,3,43,4303,Linear SVM,rfe,4.0,2,False,39,1,1,1.0775605654156057
+golub,2,3,43,4303,Linear SVM,rfe,4.0,2,False,46,1,1,1.1311808230273805
+golub,2,3,43,4303,Linear SVM,rfe,4.0,2,False,54,0,0,-0.9310445561876872
+golub,2,3,43,4303,Linear SVM,rfe,4.0,2,False,55,1,1,0.5321092527252952
+golub,2,3,43,4303,Linear SVM,rfe,4.0,2,False,61,0,1,0.15374805787044787
+golub,2,3,43,4303,Linear SVM,rfe,4.0,2,False,67,1,0,-0.7103716834830296
+golub,2,3,43,4303,Linear SVM,rfe,4.0,2,False,70,1,1,0.8759977792280134
+golub,2,3,43,4303,XGBoost,rfe,4.0,8,False,9,1,1,0.9294024705886841
+golub,2,3,43,4303,XGBoost,rfe,4.0,8,False,15,1,1,0.9294024705886841
+golub,2,3,43,4303,XGBoost,rfe,4.0,8,False,18,1,1,0.9294024705886841
+golub,2,3,43,4303,XGBoost,rfe,4.0,8,False,21,1,1,0.9294024705886841
+golub,2,3,43,4303,XGBoost,rfe,4.0,8,False,28,0,1,0.9294024705886841
+golub,2,3,43,4303,XGBoost,rfe,4.0,8,False,31,0,0,0.1552419662475586
+golub,2,3,43,4303,XGBoost,rfe,4.0,8,False,32,0,0,0.1552419662475586
+golub,2,3,43,4303,XGBoost,rfe,4.0,8,False,39,1,1,0.9294024705886841
+golub,2,3,43,4303,XGBoost,rfe,4.0,8,False,46,1,1,0.9294024705886841
+golub,2,3,43,4303,XGBoost,rfe,4.0,8,False,54,0,0,0.1552419662475586
+golub,2,3,43,4303,XGBoost,rfe,4.0,8,False,55,1,1,0.9294024705886841
+golub,2,3,43,4303,XGBoost,rfe,4.0,8,False,61,0,1,0.9294024705886841
+golub,2,3,43,4303,XGBoost,rfe,4.0,8,False,67,1,0,0.1552419662475586
+golub,2,3,43,4303,XGBoost,rfe,4.0,8,False,70,1,1,0.9294024705886841
+golub,2,3,43,4303,Decision Tree,rfe,8.0,4,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,8.0,4,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,8.0,4,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,8.0,4,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,8.0,4,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,8.0,4,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,8.0,4,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,8.0,4,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,8.0,4,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,8.0,4,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,8.0,4,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,8.0,4,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,8.0,4,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,8.0,4,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,rfe,8.0,1,False,9,1,1,0.7906950592990061
+golub,2,3,43,4303,Linear SVM,rfe,8.0,1,False,15,1,1,1.1379235526393474
+golub,2,3,43,4303,Linear SVM,rfe,8.0,1,False,18,1,1,0.2781351820402081
+golub,2,3,43,4303,Linear SVM,rfe,8.0,1,False,21,1,1,1.373976797564085
+golub,2,3,43,4303,Linear SVM,rfe,8.0,1,False,28,0,0,-0.32722560873407175
+golub,2,3,43,4303,Linear SVM,rfe,8.0,1,False,31,0,0,-0.3411212451009273
+golub,2,3,43,4303,Linear SVM,rfe,8.0,1,False,32,0,0,-0.08338745116068469
+golub,2,3,43,4303,Linear SVM,rfe,8.0,1,False,39,1,1,1.2018568540128007
+golub,2,3,43,4303,Linear SVM,rfe,8.0,1,False,46,1,1,1.574798646422181
+golub,2,3,43,4303,Linear SVM,rfe,8.0,1,False,54,0,0,-0.45852753826326814
+golub,2,3,43,4303,Linear SVM,rfe,8.0,1,False,55,1,1,0.4374114162888378
+golub,2,3,43,4303,Linear SVM,rfe,8.0,1,False,61,0,0,-0.14433327492182485
+golub,2,3,43,4303,Linear SVM,rfe,8.0,1,False,67,1,0,-0.17356108514145846
+golub,2,3,43,4303,Linear SVM,rfe,8.0,1,False,70,1,1,1.0983452280939034
+golub,2,3,43,4303,XGBoost,rfe,8.0,7,False,9,1,1,0.9477038383483887
+golub,2,3,43,4303,XGBoost,rfe,8.0,7,False,15,1,1,0.9477038383483887
+golub,2,3,43,4303,XGBoost,rfe,8.0,7,False,18,1,1,0.9477038383483887
+golub,2,3,43,4303,XGBoost,rfe,8.0,7,False,21,1,1,0.9477038383483887
+golub,2,3,43,4303,XGBoost,rfe,8.0,7,False,28,0,1,0.9477038383483887
+golub,2,3,43,4303,XGBoost,rfe,8.0,7,False,31,0,0,0.05229618772864342
+golub,2,3,43,4303,XGBoost,rfe,8.0,7,False,32,0,0,0.05229618772864342
+golub,2,3,43,4303,XGBoost,rfe,8.0,7,False,39,1,1,0.9477038383483887
+golub,2,3,43,4303,XGBoost,rfe,8.0,7,False,46,1,1,0.9477038383483887
+golub,2,3,43,4303,XGBoost,rfe,8.0,7,False,54,0,0,0.05229618772864342
+golub,2,3,43,4303,XGBoost,rfe,8.0,7,False,55,1,1,0.9477038383483887
+golub,2,3,43,4303,XGBoost,rfe,8.0,7,False,61,0,1,0.9477038383483887
+golub,2,3,43,4303,XGBoost,rfe,8.0,7,False,67,1,0,0.05229618772864342
+golub,2,3,43,4303,XGBoost,rfe,8.0,7,False,70,1,1,0.9477038383483887
+golub,2,3,43,4303,Decision Tree,rfe,16.0,1,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,16.0,1,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,16.0,1,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,16.0,1,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,16.0,1,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,16.0,1,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,16.0,1,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,16.0,1,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,16.0,1,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,16.0,1,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,16.0,1,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,16.0,1,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,16.0,1,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,16.0,1,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,rfe,16.0,1,True,9,1,1,1.1777775538085282
+golub,2,3,43,4303,Linear SVM,rfe,16.0,1,True,15,1,1,1.5101991687484662
+golub,2,3,43,4303,Linear SVM,rfe,16.0,1,True,18,1,1,0.6357227302518222
+golub,2,3,43,4303,Linear SVM,rfe,16.0,1,True,21,1,1,1.512975320647177
+golub,2,3,43,4303,Linear SVM,rfe,16.0,1,True,28,0,0,-0.257300351091925
+golub,2,3,43,4303,Linear SVM,rfe,16.0,1,True,31,0,0,-0.5179080029052747
+golub,2,3,43,4303,Linear SVM,rfe,16.0,1,True,32,0,0,-0.13914517882273986
+golub,2,3,43,4303,Linear SVM,rfe,16.0,1,True,39,1,1,1.4399920165366307
+golub,2,3,43,4303,Linear SVM,rfe,16.0,1,True,46,1,1,1.6062714647408727
+golub,2,3,43,4303,Linear SVM,rfe,16.0,1,True,54,0,0,-0.4348553685441284
+golub,2,3,43,4303,Linear SVM,rfe,16.0,1,True,55,1,1,0.6382370131386258
+golub,2,3,43,4303,Linear SVM,rfe,16.0,1,True,61,0,0,-0.7154162023237447
+golub,2,3,43,4303,Linear SVM,rfe,16.0,1,True,67,1,0,-0.0914591723425367
+golub,2,3,43,4303,Linear SVM,rfe,16.0,1,True,70,1,1,1.240735660419211
+golub,2,3,43,4303,XGBoost,rfe,16.0,12,False,9,1,1,0.7784468531608582
+golub,2,3,43,4303,XGBoost,rfe,16.0,12,False,15,1,1,0.7784468531608582
+golub,2,3,43,4303,XGBoost,rfe,16.0,12,False,18,1,1,0.7784468531608582
+golub,2,3,43,4303,XGBoost,rfe,16.0,12,False,21,1,1,0.7784468531608582
+golub,2,3,43,4303,XGBoost,rfe,16.0,12,False,28,0,1,0.7784468531608582
+golub,2,3,43,4303,XGBoost,rfe,16.0,12,False,31,0,0,0.4317270517349243
+golub,2,3,43,4303,XGBoost,rfe,16.0,12,False,32,0,0,0.4317270517349243
+golub,2,3,43,4303,XGBoost,rfe,16.0,12,False,39,1,1,0.7784468531608582
+golub,2,3,43,4303,XGBoost,rfe,16.0,12,False,46,1,1,0.7784468531608582
+golub,2,3,43,4303,XGBoost,rfe,16.0,12,False,54,0,0,0.4317270517349243
+golub,2,3,43,4303,XGBoost,rfe,16.0,12,False,55,1,1,0.7784468531608582
+golub,2,3,43,4303,XGBoost,rfe,16.0,12,False,61,0,1,0.7784468531608582
+golub,2,3,43,4303,XGBoost,rfe,16.0,12,False,67,1,0,0.4317270517349243
+golub,2,3,43,4303,XGBoost,rfe,16.0,12,False,70,1,1,0.7784468531608582
+golub,2,3,43,4303,Decision Tree,rfe,32.0,31,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,32.0,31,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,32.0,31,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,32.0,31,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,32.0,31,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,32.0,31,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,32.0,31,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,32.0,31,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,32.0,31,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,32.0,31,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,32.0,31,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,32.0,31,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,32.0,31,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,32.0,31,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,rfe,32.0,1,False,9,1,1,1.418971003021019
+golub,2,3,43,4303,Linear SVM,rfe,32.0,1,False,15,1,1,1.4518145248679655
+golub,2,3,43,4303,Linear SVM,rfe,32.0,1,False,18,1,1,0.9829069143297756
+golub,2,3,43,4303,Linear SVM,rfe,32.0,1,False,21,1,1,1.3926129131615894
+golub,2,3,43,4303,Linear SVM,rfe,32.0,1,False,28,0,0,-0.3972718443077392
+golub,2,3,43,4303,Linear SVM,rfe,32.0,1,False,31,0,0,-0.6125970367734281
+golub,2,3,43,4303,Linear SVM,rfe,32.0,1,False,32,0,0,-0.2631463116122086
+golub,2,3,43,4303,Linear SVM,rfe,32.0,1,False,39,1,1,1.5496015761303632
+golub,2,3,43,4303,Linear SVM,rfe,32.0,1,False,46,1,1,1.4046004347297503
+golub,2,3,43,4303,Linear SVM,rfe,32.0,1,False,54,0,0,-0.8305054936619447
+golub,2,3,43,4303,Linear SVM,rfe,32.0,1,False,55,1,1,0.5976450245736096
+golub,2,3,43,4303,Linear SVM,rfe,32.0,1,False,61,0,0,-0.46881273010091895
+golub,2,3,43,4303,Linear SVM,rfe,32.0,1,False,67,1,1,0.09767572252359857
+golub,2,3,43,4303,Linear SVM,rfe,32.0,1,False,70,1,1,0.8480129900830862
+golub,2,3,43,4303,XGBoost,rfe,32.0,1,False,9,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,32.0,1,False,15,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,32.0,1,False,18,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,32.0,1,False,21,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,32.0,1,False,28,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,32.0,1,False,31,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,32.0,1,False,32,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,32.0,1,False,39,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,32.0,1,False,46,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,32.0,1,False,54,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,32.0,1,False,55,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,32.0,1,False,61,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,32.0,1,False,67,1,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,32.0,1,False,70,1,1,0.8194374442100525
+golub,2,3,43,4303,Decision Tree,rfe,64.0,1,True,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,64.0,1,True,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,64.0,1,True,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,64.0,1,True,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,64.0,1,True,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,64.0,1,True,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,64.0,1,True,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,64.0,1,True,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,64.0,1,True,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,64.0,1,True,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,64.0,1,True,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,64.0,1,True,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,64.0,1,True,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,64.0,1,True,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,rfe,64.0,1,False,9,1,1,1.6245962089615817
+golub,2,3,43,4303,Linear SVM,rfe,64.0,1,False,15,1,1,1.6225651771017269
+golub,2,3,43,4303,Linear SVM,rfe,64.0,1,False,18,1,1,0.7781456739317284
+golub,2,3,43,4303,Linear SVM,rfe,64.0,1,False,21,1,1,0.9962489210848502
+golub,2,3,43,4303,Linear SVM,rfe,64.0,1,False,28,0,0,-0.25338516862902905
+golub,2,3,43,4303,Linear SVM,rfe,64.0,1,False,31,0,0,-0.5333408250733366
+golub,2,3,43,4303,Linear SVM,rfe,64.0,1,False,32,0,0,-0.19747545085120977
+golub,2,3,43,4303,Linear SVM,rfe,64.0,1,False,39,1,1,1.46541912555184
+golub,2,3,43,4303,Linear SVM,rfe,64.0,1,False,46,1,1,1.3326585308727745
+golub,2,3,43,4303,Linear SVM,rfe,64.0,1,False,54,0,0,-0.577238165096756
+golub,2,3,43,4303,Linear SVM,rfe,64.0,1,False,55,1,1,0.6732959714023545
+golub,2,3,43,4303,Linear SVM,rfe,64.0,1,False,61,0,0,-0.5424764948345486
+golub,2,3,43,4303,Linear SVM,rfe,64.0,1,False,67,1,1,0.20781379174307243
+golub,2,3,43,4303,Linear SVM,rfe,64.0,1,False,70,1,1,0.8159906614522036
+golub,2,3,43,4303,XGBoost,rfe,64.0,1,False,9,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,64.0,1,False,15,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,64.0,1,False,18,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,64.0,1,False,21,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,64.0,1,False,28,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,64.0,1,False,31,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,64.0,1,False,32,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,64.0,1,False,39,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,64.0,1,False,46,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,64.0,1,False,54,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,64.0,1,False,55,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,64.0,1,False,61,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,64.0,1,False,67,1,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,64.0,1,False,70,1,1,0.8194374442100525
+golub,2,3,43,4303,Decision Tree,rfe,128.0,31,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,128.0,31,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,128.0,31,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,128.0,31,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,128.0,31,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,128.0,31,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,128.0,31,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,128.0,31,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,128.0,31,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,128.0,31,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,128.0,31,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,128.0,31,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,128.0,31,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,128.0,31,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,rfe,128.0,1,False,9,1,1,1.4579430817776644
+golub,2,3,43,4303,Linear SVM,rfe,128.0,1,False,15,1,1,1.5255215105205893
+golub,2,3,43,4303,Linear SVM,rfe,128.0,1,False,18,1,1,0.4964021359103174
+golub,2,3,43,4303,Linear SVM,rfe,128.0,1,False,21,1,1,0.7176853090981148
+golub,2,3,43,4303,Linear SVM,rfe,128.0,1,False,28,0,0,-0.19819048749839663
+golub,2,3,43,4303,Linear SVM,rfe,128.0,1,False,31,0,0,-0.5212043863797609
+golub,2,3,43,4303,Linear SVM,rfe,128.0,1,False,32,0,0,-0.03969196535142211
+golub,2,3,43,4303,Linear SVM,rfe,128.0,1,False,39,1,1,1.1590689190364811
+golub,2,3,43,4303,Linear SVM,rfe,128.0,1,False,46,1,1,1.1722022078436396
+golub,2,3,43,4303,Linear SVM,rfe,128.0,1,False,54,0,0,-0.5670866096370659
+golub,2,3,43,4303,Linear SVM,rfe,128.0,1,False,55,1,1,0.5506229566854365
+golub,2,3,43,4303,Linear SVM,rfe,128.0,1,False,61,0,0,-0.37541880490848356
+golub,2,3,43,4303,Linear SVM,rfe,128.0,1,False,67,1,1,0.117359433802187
+golub,2,3,43,4303,Linear SVM,rfe,128.0,1,False,70,1,1,0.742769278718158
+golub,2,3,43,4303,XGBoost,rfe,128.0,1,False,9,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,128.0,1,False,15,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,128.0,1,False,18,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,128.0,1,False,21,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,128.0,1,False,28,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,128.0,1,False,31,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,128.0,1,False,32,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,128.0,1,False,39,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,128.0,1,False,46,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,128.0,1,False,54,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,128.0,1,False,55,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,128.0,1,False,61,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,128.0,1,False,67,1,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,128.0,1,False,70,1,1,0.8194374442100525
+golub,2,3,43,4303,Decision Tree,rfe,256.0,1,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,256.0,1,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,256.0,1,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,256.0,1,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,256.0,1,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,256.0,1,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,256.0,1,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,256.0,1,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,256.0,1,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,256.0,1,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,256.0,1,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,256.0,1,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,256.0,1,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,256.0,1,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,rfe,256.0,1,False,9,1,1,1.2338619499711503
+golub,2,3,43,4303,Linear SVM,rfe,256.0,1,False,15,1,1,1.4139804301931143
+golub,2,3,43,4303,Linear SVM,rfe,256.0,1,False,18,1,1,0.44914805229364274
+golub,2,3,43,4303,Linear SVM,rfe,256.0,1,False,21,1,1,1.1568615554002457
+golub,2,3,43,4303,Linear SVM,rfe,256.0,1,False,28,0,0,-0.3403648970415507
+golub,2,3,43,4303,Linear SVM,rfe,256.0,1,False,31,0,0,-0.5943983789821063
+golub,2,3,43,4303,Linear SVM,rfe,256.0,1,False,32,0,0,-0.005964657226209202
+golub,2,3,43,4303,Linear SVM,rfe,256.0,1,False,39,1,1,1.007210089359658
+golub,2,3,43,4303,Linear SVM,rfe,256.0,1,False,46,1,1,1.126227877827695
+golub,2,3,43,4303,Linear SVM,rfe,256.0,1,False,54,0,0,-0.5166434536365929
+golub,2,3,43,4303,Linear SVM,rfe,256.0,1,False,55,1,1,0.37529305945457553
+golub,2,3,43,4303,Linear SVM,rfe,256.0,1,False,61,0,0,-0.2837621807433751
+golub,2,3,43,4303,Linear SVM,rfe,256.0,1,False,67,1,1,0.11686899519558452
+golub,2,3,43,4303,Linear SVM,rfe,256.0,1,False,70,1,1,0.8256649976540376
+golub,2,3,43,4303,XGBoost,rfe,256.0,1,False,9,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,256.0,1,False,15,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,256.0,1,False,18,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,256.0,1,False,21,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,256.0,1,False,28,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,256.0,1,False,31,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,256.0,1,False,32,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,256.0,1,False,39,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,256.0,1,False,46,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,256.0,1,False,54,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,256.0,1,False,55,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,256.0,1,False,61,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,256.0,1,False,67,1,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,256.0,1,False,70,1,1,0.8194374442100525
+golub,2,3,43,4303,Decision Tree,rfe,512.0,31,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,512.0,31,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,512.0,31,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,512.0,31,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,512.0,31,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,512.0,31,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,512.0,31,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,512.0,31,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,512.0,31,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,512.0,31,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,512.0,31,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,512.0,31,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,512.0,31,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,512.0,31,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,rfe,512.0,1,False,9,1,1,0.980865894270705
+golub,2,3,43,4303,Linear SVM,rfe,512.0,1,False,15,1,1,1.4754740942325726
+golub,2,3,43,4303,Linear SVM,rfe,512.0,1,False,18,1,1,0.48112238533359325
+golub,2,3,43,4303,Linear SVM,rfe,512.0,1,False,21,1,1,1.2143550545871373
+golub,2,3,43,4303,Linear SVM,rfe,512.0,1,False,28,0,0,-0.2504542399230646
+golub,2,3,43,4303,Linear SVM,rfe,512.0,1,False,31,0,0,-0.6157653995657383
+golub,2,3,43,4303,Linear SVM,rfe,512.0,1,False,32,0,1,0.04532387361629969
+golub,2,3,43,4303,Linear SVM,rfe,512.0,1,False,39,1,1,1.0282073320410738
+golub,2,3,43,4303,Linear SVM,rfe,512.0,1,False,46,1,1,1.0237189669221345
+golub,2,3,43,4303,Linear SVM,rfe,512.0,1,False,54,0,0,-0.6880960221150679
+golub,2,3,43,4303,Linear SVM,rfe,512.0,1,False,55,1,1,0.34291392044799857
+golub,2,3,43,4303,Linear SVM,rfe,512.0,1,False,61,0,0,-0.29314713919912927
+golub,2,3,43,4303,Linear SVM,rfe,512.0,1,False,67,1,0,-0.21130303556286267
+golub,2,3,43,4303,Linear SVM,rfe,512.0,1,False,70,1,1,0.8891789880990303
+golub,2,3,43,4303,XGBoost,rfe,512.0,1,False,9,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,512.0,1,False,15,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,512.0,1,False,18,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,512.0,1,False,21,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,512.0,1,False,28,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,512.0,1,False,31,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,512.0,1,False,32,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,512.0,1,False,39,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,512.0,1,False,46,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,512.0,1,False,54,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,512.0,1,False,55,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,512.0,1,False,61,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,512.0,1,False,67,1,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,512.0,1,False,70,1,1,0.8194374442100525
+golub,2,3,43,4303,Decision Tree,rfe,1024.0,31,False,9,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,1024.0,31,False,15,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,1024.0,31,False,18,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,1024.0,31,False,21,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,1024.0,31,False,28,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,1024.0,31,False,31,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,1024.0,31,False,32,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,1024.0,31,False,39,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,1024.0,31,False,46,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,1024.0,31,False,54,0,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,1024.0,31,False,55,1,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,1024.0,31,False,61,0,1,1.0
+golub,2,3,43,4303,Decision Tree,rfe,1024.0,31,False,67,1,0,0.0
+golub,2,3,43,4303,Decision Tree,rfe,1024.0,31,False,70,1,1,1.0
+golub,2,3,43,4303,Linear SVM,rfe,1024.0,1,False,9,1,1,1.0028670646733282
+golub,2,3,43,4303,Linear SVM,rfe,1024.0,1,False,15,1,1,1.420843520350129
+golub,2,3,43,4303,Linear SVM,rfe,1024.0,1,False,18,1,1,0.5184103582850972
+golub,2,3,43,4303,Linear SVM,rfe,1024.0,1,False,21,1,1,1.02199826188798
+golub,2,3,43,4303,Linear SVM,rfe,1024.0,1,False,28,0,0,-0.25801032468041724
+golub,2,3,43,4303,Linear SVM,rfe,1024.0,1,False,31,0,0,-0.501198482230206
+golub,2,3,43,4303,Linear SVM,rfe,1024.0,1,False,32,0,0,-0.025061839715920575
+golub,2,3,43,4303,Linear SVM,rfe,1024.0,1,False,39,1,1,1.009715951781966
+golub,2,3,43,4303,Linear SVM,rfe,1024.0,1,False,46,1,1,1.0357274176075362
+golub,2,3,43,4303,Linear SVM,rfe,1024.0,1,False,54,0,0,-0.6807605871636049
+golub,2,3,43,4303,Linear SVM,rfe,1024.0,1,False,55,1,1,0.3565647089615502
+golub,2,3,43,4303,Linear SVM,rfe,1024.0,1,False,61,0,0,-0.16741448050567614
+golub,2,3,43,4303,Linear SVM,rfe,1024.0,1,False,67,1,0,-0.06317462099376203
+golub,2,3,43,4303,Linear SVM,rfe,1024.0,1,False,70,1,1,0.8563220745284096
+golub,2,3,43,4303,XGBoost,rfe,1024.0,1,False,9,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,1024.0,1,False,15,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,1024.0,1,False,18,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,1024.0,1,False,21,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,1024.0,1,False,28,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,1024.0,1,False,31,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,1024.0,1,False,32,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,1024.0,1,False,39,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,1024.0,1,False,46,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,1024.0,1,False,54,0,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,1024.0,1,False,55,1,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,1024.0,1,False,61,0,1,0.8194374442100525
+golub,2,3,43,4303,XGBoost,rfe,1024.0,1,False,67,1,0,0.18056254088878632
+golub,2,3,43,4303,XGBoost,rfe,1024.0,1,False,70,1,1,0.8194374442100525
