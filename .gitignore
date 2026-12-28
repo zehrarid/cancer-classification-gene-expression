@@ -3,8 +3,25 @@ data/
 *.csv
 !/splits/golub_split.csv
 !/splits/shipp_split.csv
+!/splits/golub_nested_cv.csv
+!/splits/shipp_nested_cv.csv
 *.rda
 *.tar.gz
+
+# Experiment results and final figures
+!/results/fixed_split/*.csv
+!/results/nested_cv/**/*.csv
+!/results/ablation/**/*.csv
+# Inputs for the results notebook and cached interpretation plots
+!/results/final_analysis/training_diagnostics.csv
+!/results/final_analysis/importance_overview.csv
+!/results/final_analysis/prediction_audit.csv
+!/results/final_analysis/fold_importance.csv
+!/results/figures/**/*.png
+/results/pilot/
+/results/*.png
+/results/nested_cv/**/completed.txt
+/results/ablation/**/completed.txt
 
 # Python
 __pycache__/
